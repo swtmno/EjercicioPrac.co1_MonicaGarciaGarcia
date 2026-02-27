@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{layout :: head}"></head>
+<body>
+    <nav th:replace="~{layout :: menu}"></nav>
+
+    <main class="container">
+        <div class="p-5 mb-4 rounded-3 shadow-sm" style="background-color: var(--amarillo-pastel);">
+            <div class="container-fluid py-5 text-center">
+                <h1 class="display-5 fw-bold">Bienvenida a tu Oasis de Belleza</h1>
+                <p class="fs-4">Descubre nuestros servicios de spa, uñas y peluquería profesional.</p>
+                <a th:href="@{/servicios/listado}" class="btn btn-dark btn-lg">Ver Catálogo</a>
+            </div>
+        </div>
+
+        <div class="row align-items-center mt-5">
+            <div class="col-md-7">
+                <h2>Nuestra Pasión por el Estilo</h2>
+                <p>En nuestro salón utilizamos los mejores productos para cuidar de ti. Te invitamos a ver cómo trabajamos en nuestro último servicio de Spa Facial.</p>
+                <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video de servicio" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <div class="col-md-5">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-header card-header-beauty">
+                        <h4 class="mb-0">Quejas y Sugerencias</h4>
+                    </div>
+                    <div class="card-body text-center p-4">
+                        <p>Tu opinión nos ayuda a mejorar. ¡Queremos escucharte!</p>
+                        <a th:href="@{/contacto}" class="btn btn-beauty w-100">Enviar Comentario</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer th:replace="~{layout :: footer}"></footer>
+</body>
+</html>

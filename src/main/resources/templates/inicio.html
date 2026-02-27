@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="base :: contenido">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio</title>
+</head>
+<body>
+<section>
+    <h2>Bienvenidos al Salón de Belleza</h2>
+    <p>Descubre nuestros servicios exclusivos para tu cuidado personal.</p>
+
+    <!-- Promoción -->
+    <div>
+        <h3>Promoción especial: Corte de Cabello Mujer</h3>
+        <p>¡Ven a lucirte!</p>
+    </div>
+
+    <!-- Imagen completa destacada -->
+    <div style="text-align:center; margin-top:2rem;">
+        <img src="https://i.pinimg.com/736x/6c/f7/f6/6cf7f65c14f2f53d22dcc2c15bf0ae83.jpg"
+             alt="Imagen promocional salón de belleza"
+             style="width:80%; border:3px solid #c82333; border-radius:10px;">
+    </div>
+
+    <!-- Lista dinámica de servicios -->
+    <div style="margin-top:2rem;">
+        <h2>Servicios Disponibles</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Categoría</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="servicio : ${servicios}">
+                    <td th:text="${servicio.nombreServicio}"></td>
+                    <td th:text="${servicio.precioServicio}"></td>
+                    <td th:text="${servicio.categoria.nombreCategoria}"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</body>
+</html>
